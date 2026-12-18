@@ -1,0 +1,8 @@
+*/.idea/*/workspace.xml
+*/.idea/*/usage.statistics.xml
+**/**.user
+**/*.cache
+**/Debug/**
+**/debug/**
+**/obj/**
+Directory.Build.props
