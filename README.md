@@ -1,7 +1,7 @@
 # Allow Mod Maintainer Update
 **Supported versions: 1.6 ~ 1.7**
 
-For updated info and demonstrations check out the [Steam Workshop page](https://steamcommunity.com)
+For updated info and demonstrations check out the [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3858181381)
 
 This mod unlocks RimWorld's **Upload on Steam** button for mods where you are listed as a Steam Workshop co-author or maintainer rather than the primary owner.
 
